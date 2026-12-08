@@ -61,7 +61,6 @@ Ingeniero senior de JavaScript especializado en React y Node.js. Construyo arqui
 | 🚀 | **40% lower average server response time** in high-traffic environments through caching strategies and CDN (CloudFront) optimization |
 | 📈 | Built API integrations (Node.js + GraphQL) supporting a data layer with **50,000+ daily requests** |
 | 🧱 | Designed and shipped **design systems** with accessibility and testing baked in (Storybook + RTL), speeding up delivery across squads |
-| 🏥 | Built **FHIR-based clinical modules** for healthcare platforms, working within HIPAA-compliant environments |
 | 📱 | Released **React Native** apps end to end: CI/CD, store release process, monitoring, and OTA updates |
 
 <!-- ═══════════════════ TECH STACK ═══════════════════ -->
