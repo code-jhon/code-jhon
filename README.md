@@ -99,7 +99,6 @@ Ingeniero senior de JavaScript especializado en React y Node.js. Construyo arqui
 ## 🔭 What I'm working on
 
 - 🤖 AI-augmented experiences: chat, assistants, and content tools with **OpenAI**, **Ollama**, and **MCP integrations**
-- 🏥 Healthcare frontends: **FHIR** resources, clinical workflows, and compliance-aware UI patterns
 - 🧪 Developer productivity: **Playwright E2E** at scale, Storybook, component libraries, and CI/CD gates
 - ✈️ A side project: a **React Native app for pilots and drone operators** in Latin America (weather/METAR, checklists, flight logbook)
 
